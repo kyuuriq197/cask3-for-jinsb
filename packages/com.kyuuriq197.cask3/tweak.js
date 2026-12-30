@@ -1,4 +1,4 @@
-const VERSION = "1.0.1";
+const VERSION = "1.0.2";
 const STYLES = [
   null,
   { key: "opacity", values: [0, 1] },
@@ -111,6 +111,31 @@ tryHook("UITableViewCell", "didMoveToWindow", (cell, orig) => {
   if (cell && cell.window() && numPref("animateAlways", 0) === 1) {
     animateCell(cell);
   }
+  return res;
+});
+
+// Экспериментальные хуки для рабочего стола / папок (если jinsb инжектится в SpringBoard).
+tryHook("SBIconListView", "layoutIconsNow", (listView, orig) => {
+  const res = orig();
+  try {
+    const icons = listView && typeof listView.icons === "function" ? listView.icons() : null;
+    if (icons && typeof icons.count === "function") {
+      const count = icons.count();
+      for (let i = 0; i < count; i++) {
+        const icon = icons.objectAtIndex_(i);
+        const view = icon && typeof listView.iconViewForIcon_ === "function" ? listView.iconViewForIcon_(icon) : null;
+        if (view) animateCell(view);
+      }
+    }
+  } catch (e) {
+    log("Cask 3 SBIconListView error:", String(e));
+  }
+  return res;
+});
+
+tryHook("SBFolderView", "setCurrentPageIndex:animated:", (folderView, orig, idx, animated) => {
+  const res = orig(idx, animated);
+  if (folderView) animateCell(folderView);
   return res;
 });
 
