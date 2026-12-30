@@ -1,7 +1,7 @@
 {
   "id": "com.kyuuriq197.cask3",
   "name": "Cask 3",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "kyuuriq197 (Community adaptation)",
   "description": "Animated table-cell appearances while scrolling. Reimplementation for jinsb.",
   "section": "Animations",
