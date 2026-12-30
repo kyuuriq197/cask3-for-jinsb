@@ -10,8 +10,15 @@
       "author": "kyuuriq197 (Community adaptation)",
       "description": "Animated table-cell appearances while scrolling. Reimplementation for jinsb.",
       "section": "Animations",
-      "url": "[https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/tweak.js](https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/tweak.js)",
-      "packageJson": "[https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/package.json](https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/package.json)"
+      "path": "packages/com.kyuuriq197.cask3/tweak.js",
+      "script": "packages/com.kyuuriq197.cask3/tweak.js",
+      "files": [
+        "packages/com.kyuuriq197.cask3/tweak.js",
+        "packages/com.kyuuriq197.cask3/package.json"
+      ],
+      "url": "https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/tweak.js",
+      "packageUrl": "https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/package.json",
+      "packageJson": "https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/package.json"
     }
   ]
 }
