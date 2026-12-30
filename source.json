@@ -1,0 +1,17 @@
+{
+  "name": "cask 3 for jinsb",
+  "description": "Animated UITableView cell appearances while scrolling, adapted for jinsb.",
+  "author": "kyuuriq197",
+  "packages": [
+    {
+      "id": "com.kyuuriq197.cask3",
+      "name": "cask 3",
+      "version": "1.0.0",
+      "author": "kyuuriq197 (Community adaptation)",
+      "description": "Animated table-cell appearances while scrolling. Reimplementation for jinsb.",
+      "section": "Animations",
+      "url": "[https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/tweak.js](https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/tweak.js)",
+      "packageJson": "[https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/package.json](https://raw.githubusercontent.com/kyuuriq197/cask3-for-jinsb/main/packages/com.kyuuriq197.cask3/package.json)"
+    }
+  ]
+}
